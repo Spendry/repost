@@ -33,4 +33,4 @@ This is a design and product-thinking artifact: a prototype and a plan, not a sh
 
 ## Credit
 
-Concept and design: S. Pendry, developed through guided AI collaboration. © 2026 S. Pendry, all rights reserved.
+Concept and design: S. Pendry, developed through guided AI collaboration. © 2026 S. Pendry, all rights reserved. There is no open licence here, by choice.
